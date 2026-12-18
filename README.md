@@ -101,7 +101,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1 `
 把 `build/libs/inveditor-1.3.0-mc26.1.2.jar` 放进你的 26.1.2 实例的 `mods` 目录，例如：
 
 ```
-<你的 PCL2>\.minecraft\versions\<26.1.2 实例>\mods\
+\.minecraft\versions\<26.1.2 实例>\mods\
 ```
 
 **注意**：同一个实例的 `mods` 目录里不能同时存在两个 `inveditor` 的 jar（modId 相同会报重复）。
