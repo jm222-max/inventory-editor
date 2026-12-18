@@ -1,0 +1,29 @@
+license="MIT"
+
+[[mods]]
+    modId="inveditor"
+    version="1.3.0"
+    displayName="Inventory Editor"
+    description='''
+Right-click any item or empty slot in your inventory or container to open the item editor,
+while the inventory stays open underneath. Edit item type (with icon search), display name,
+lore, count, repair cost, unbreakable and dye; add any enchantment at any level, potion
+effects, attribute modifiers and fireworks. Enchantments, potion effects and attributes can
+be searched by name or ID and come with Chinese explanations. Works in singleplayer; on
+dedicated servers requires OP level 2+.
+This build targets Minecraft 26.1.2 / NeoForge 26.1.2.130.
+'''
+
+[[dependencies.inveditor]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.130,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.inveditor]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2]"
+    ordering="NONE"
+    side="BOTH"

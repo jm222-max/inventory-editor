@@ -1,0 +1,28 @@
+license="${mod_license}"
+
+[[mods]]
+    modId="${mod_id}"
+    version="${mod_version}"
+    displayName="${mod_name}"
+    description='''
+Right-click any item or empty slot in your inventory or container to open the item editor,
+while the inventory stays open underneath. Edit item type (with icon search), display name,
+lore, count, repair cost, unbreakable and dye; add any enchantment at any level, potion
+effects, attribute modifiers and fireworks. Enchantments, potion effects and attributes can
+be searched by name or ID and come with Chinese explanations. Works in singleplayer; on
+dedicated servers requires OP level 2+.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
